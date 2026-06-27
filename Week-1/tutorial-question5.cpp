@@ -24,7 +24,6 @@ int main()
     cout << "Balance after one year\t" << finalBalance << endl;
 
     accountBalance = finalBalance;
-    //numberOfYears += 1;
 
     double secondYearBalance = simpleInterest(accountBalance, interestRate, numberOfYears);
     cout << "Balance after two years\t" << secondYearBalance << endl;
