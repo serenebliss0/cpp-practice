@@ -6,15 +6,23 @@
 using namespace std;
 
 int generateRandom(){
-    srand(time(0));
     return rand() % 6 + 1;
 }
 
 int main(){
-    int counter = 0;
-    int guess[10000];
+    srand(time(0));
+
+    int occurrences[6] = {0};
 
     for (int i = 0; i < 10000; i++){
-        guess[i] = generateRandom();
+        int roll = generateRandom();
+
+        occurrences[roll-1]++;
     }
+
+    for (int i = 0; i < 6; i++){
+        cout << "Value " << i+ 1 << ": " << occurrences[i] << endl;
+    }
+
+
 }
