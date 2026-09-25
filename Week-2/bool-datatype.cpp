@@ -8,7 +8,7 @@ int main() {
     cout << (4 > 5); //prints 0
 
     //any non-zero value evaluates to true
-    bool b1 = -1.5;
+    bool b1 = -1.5; //this is still true
     bool b2 = 0;
     bool b3 = 1.5;
 
