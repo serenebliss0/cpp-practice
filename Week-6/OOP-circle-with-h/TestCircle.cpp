@@ -1,0 +1,23 @@
+#include <iostream>
+#include "Circle.h"
+
+
+int main(){
+
+    Circle circle1 = (1.0); //copy-initialization
+    Circle circle2 = 25; //direct-initialization
+    Circle circle3 = 125;
+
+    cout << "The area of the circle of radius " << circle1.radius << " is " << circle1.getArea() << endl;
+    cout << "The area of the circle of radius " << circle2.radius << " is " << circle2.getArea() << endl;
+    cout << "The area of the circle of radius " << circle3.radius << " is " << circle3.getArea() << endl;
+
+    circle2.radius = 100;
+    cout << "The area of the circle of radius " << circle2.radius << " is " << circle2.getArea() << endl;
+    
+    return 0;
+
+    //```SemireScript
+    // *stoptr PAGE 21
+    //```
+}
